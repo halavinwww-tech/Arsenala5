@@ -23,24 +23,24 @@ today = datetime.date.today().isoformat()
 
 META = {
     "lv": dict(
-        title="Trīs Maisi — Arsenāla iela 5, Vecrīga | Vēsturiskas noliktavas rekonstrukcija",
-        desc="Trīs Maisi — 18. gs. noliktavu komplekss Arsenāla ielā 5, Vecrīgā (UNESCO). ~1 850 m² rekonstrukcijas projekts: 27–32 dzīvokļi, 351 m² komercplatību, GDV €8,3\u00a0milj., IRR 24,5\u00a0%.",
+        title="Trīs Maisi — Arsenāla iela 5, Vecrīga | Noliktavas rekonstrukcija",
+        desc="Trīs Maisi — 18. gs. noliktavu komplekss Arsenāla ielā 5, Vecrīgā (UNESCO). ~1 850 m², 27–32 dzīvokļi, komercplatības, GDV €8,3\u00a0milj., IRR 24,5\u00a0%.",
         og_title="Trīs Maisi — Arsenāla iela 5, Vecrīga",
         og_desc="18. gs. noliktavu kompleksa rekonstrukcija Vecrīgā: ~1 850 m², 27–32 dzīvokļi, komercplatības. GDV €8,3\u00a0milj., IRR 24,5\u00a0%.",
         tw_desc="18. gs. noliktavu kompleksa rekonstrukcija Vecrīgā: ~1 850 m², 27–32 dzīvokļi.",
         keywords="Arsenāla iela 5, Trīs Maisi, Vecrīga, nekustamais īpašums Rīgā, noliktavas rekonstrukcija, investīciju projekts, vēsturiska ēka, UNESCO",
         locale="lv_LV", author="SIA „Arsenāla 5“", img_alt="Trīs Maisi — Arsenāla iela 5, Vecrīga"),
     "en": dict(
-        title="Trīs Maisi — Arsenāla Street 5, Old Riga | Historic Warehouse Redevelopment",
-        desc="Trīs Maisi — an 18th-century warehouse complex at Arsenāla Street 5 in Old Riga (UNESCO). ~1,850 m² redevelopment: 27–32 apartments, 351 m² commercial, GDV €8.3M, IRR 24.5%.",
+        title="Trīs Maisi — Arsenāla Street 5, Old Riga | Warehouse Redevelopment",
+        desc="Trīs Maisi — 18th-century warehouse complex, Arsenāla Street 5, Old Riga (UNESCO). ~1,850 m²: 27–32 apartments, commercial, GDV €8.3M, IRR 24.5%.",
         og_title="Trīs Maisi — Arsenāla Street 5, Old Riga",
         og_desc="Redevelopment of an 18th-century warehouse complex in Old Riga: ~1,850 m², 27–32 apartments, commercial space. GDV €8.3M, IRR 24.5%.",
         tw_desc="Redevelopment of an 18th-century warehouse complex in Old Riga: ~1,850 m², 27–32 apartments.",
         keywords="Arsenala Street 5, Tris Maisi, Old Riga real estate, Riga investment property, historic building for sale Riga, warehouse redevelopment, Latvia real estate, UNESCO",
         locale="en_GB", author="“Arsenāla 5” Ltd (SIA)", img_alt="Trīs Maisi — Arsenāla Street 5, Old Riga"),
     "ru": dict(
-        title="Trīs Maisi — ул. Арсенала, 5, Старая Рига | Реконструкция исторического склада",
-        desc="Trīs Maisi — складской комплекс XVIII века на ул. Арсенала, 5 в Старой Риге (ЮНЕСКО). ~1 850 м²: 27–32 квартиры, 351 м² коммерции, GDV €8,3\u00a0млн, IRR 24,5\u00a0%.",
+        title="Trīs Maisi — ул. Арсенала, 5, Старая Рига | Реконструкция склада",
+        desc="Trīs Maisi — складской комплекс XVIII века на ул. Арсенала, 5 в Старой Риге (ЮНЕСКО). ~1 850 м²: 27–32 квартиры, коммерция, GDV €8,3\u00a0млн, IRR 24,5\u00a0%.",
         og_title="Trīs Maisi — ул. Арсенала, 5, Старая Рига",
         og_desc="Реконструкция складского комплекса XVIII века в Старой Риге: ~1 850 м², 27–32 квартиры, коммерческие помещения. GDV €8,3\u00a0млн, IRR 24,5\u00a0%.",
         tw_desc="Реконструкция складского комплекса XVIII века в Старой Риге: ~1 850 м², 27–32 квартиры.",
@@ -125,6 +125,8 @@ for lang in LANGS:
 off = localize(src, "lv").replace("__BASE__", BASE).replace('<html lang="lv">', '<html lang="lv" data-offline="1">', 1)
 off = off.replace('href="privacy.html"', f'href="{BASE}privacy.html"')
 off = re.sub(r"(assets/[\w\-]+\.jpg)", inline, off)
+# self-host resursi (fonti, Leaflet): sūtāmajā failā absolūti uz vietni
+off = off.replace('="/fonts/', f'="{BASE}fonts/').replace('="/leaflet/', f'="{BASE}leaflet/')
 (root / OFFLINE_NAME).write_text(off, encoding="utf-8")
 
 # --- privātuma politika ---

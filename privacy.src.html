@@ -9,9 +9,7 @@
 <link rel="canonical" href="__BASE__privacy.html">
 <meta name="theme-color" content="#0f1c2e">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f1c2e'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' fill='%23d4b46a' text-anchor='middle'%3E5%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/fonts/fonts.css">
 <style>
 :root{--paper:#f6f4ef;--ink:#121a26;--ink-2:#56606e;--line:#ddd8cc;--brick:#9c7a35;--gold:#b8954a;--night:#0f1c2e;--cream:#f4f2ec;--serif:"Cormorant Garamond",Georgia,serif;--sans:Inter,system-ui,-apple-system,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -57,7 +55,7 @@ footer{background:#0a1422;color:rgba(244,242,236,.55);font-size:13px;padding:24p
   <p>Šī vietne ir informatīva. Tajā nav reģistrācijas, pieteikuma formu, analītikas vai reklāmas rīku.</p>
   <ul>
     <li><b>Saziņas dati.</b> Ja sazināties ar mums pa tālruni vai e-pastu, apstrādājam jūsu sniegto informāciju (vārds, uzvārds, kontaktinformācija, ziņas saturs), lai atbildētu uz jautājumu, sniegtu informāciju par projektu vai organizētu objekta apskati.</li>
-    <li><b>Tehniskie dati.</b> Atverot vietni, jūsu pārlūks automātiski nosūta IP adresi un pārlūka informāciju mitināšanas un satura piegādes pakalpojumu sniedzējiem (sk. 4. punktu).</li>
+    <li><b>Tehniskie dati.</b> Atverot vietni, jūsu pārlūks automātiski nosūta IP adresi un pārlūka informāciju vietnes mitināšanas pakalpojuma sniedzējam, bet, ielādējot karti, arī kartes attēlu pakalpojuma sniedzējam (sk. 4. punktu).</li>
   </ul>
 
   <h2>3. Apstrādes nolūki un tiesiskais pamats</h2>
@@ -68,12 +66,10 @@ footer{background:#0a1422;color:rgba(244,242,236,.55);font-size:13px;padding:24p
 
   <h2>4. Pakalpojumu sniedzēji (saņēmēji)</h2>
   <ul>
-    <li><b>GitHub Pages</b> (GitHub, Inc.) — vietnes mitināšana; servera žurnālos var tikt reģistrēta IP adrese.</li>
-    <li><b>Google Fonts</b> (Google Ireland Ltd.) — burtveidolu ielāde.</li>
-    <li><b>cdnjs</b> (Cloudflare, Inc.) — kartes bibliotēkas Leaflet ielāde.</li>
-    <li><b>OpenStreetMap</b> (OpenStreetMap Foundation) — kartes attēlu ielāde.</li>
+    <li><b>GitHub Pages</b> (GitHub, Inc., ASV) — vietnes mitināšana, tostarp vietnē izmantoto burtveidolu un kartes bibliotēkas mitināšana; servera žurnālos var tikt reģistrēta IP adrese.</li>
+    <li><b>OpenStreetMap</b> (OpenStreetMap Foundation, Apvienotā Karaliste) — kartes attēlu (flīžu) ielāde no serveriem tile.openstreetmap.org, kuri saņem jūsu IP adresi un pārlūka informāciju.</li>
   </ul>
-  <p>Daļa šo pakalpojumu sniedzēju var apstrādāt datus ārpus Eiropas Ekonomikas zonas. Šādā gadījumā tiek piemēroti VDAR paredzētie aizsardzības mehānismi, piemēram, ES–ASV datu privātuma regulējums vai Eiropas Komisijas standarta līguma klauzulas.</p>
+  <p>Šie pakalpojumu sniedzēji var apstrādāt datus ārpus Eiropas Ekonomikas zonas. Datu nosūtīšanai uz ASV (GitHub, Inc.) tiek piemērots ES–ASV datu privātuma regulējums vai Eiropas Komisijas standarta līguma klauzulas. Attiecībā uz Apvienoto Karalisti (OpenStreetMap Foundation) ir spēkā Eiropas Komisijas lēmums par pietiekamu datu aizsardzības līmeni. Kartes attēli var tikt piegādāti arī ar starpniekserveru (kešatmiņas) tīkla palīdzību citās valstīs.</p>
 
   <h2>5. Sīkdatnes un lokālā krātuve</h2>
   <p>Vietne neizmanto sīkdatnes. Pārlūka lokālajā krātuvē (<i>localStorage</i>) tiek saglabāta tikai jūsu izvēlētā valoda (<code>arsenala5_lang</code>). Šī informācija netiek nosūtīta mums un jūs neidentificē; to var dzēst pārlūka iestatījumos.</p>
@@ -101,7 +97,7 @@ footer{background:#0a1422;color:rgba(244,242,236,.55);font-size:13px;padding:24p
   <p>This website is informational. It has no registration, enquiry forms, analytics or advertising tools.</p>
   <ul>
     <li><b>Contact data.</b> If you contact us by phone or e-mail, we process the information you provide (name, contact details, message content) to answer your question, provide information about the project or arrange a viewing.</li>
-    <li><b>Technical data.</b> When you open the website, your browser automatically sends your IP address and browser information to the hosting and content delivery providers (see section 4).</li>
+    <li><b>Technical data.</b> When you open the website, your browser automatically sends your IP address and browser information to the hosting provider and, when the map loads, to the map tile provider (see section 4).</li>
   </ul>
 
   <h2>3. Purposes and legal basis</h2>
@@ -112,12 +108,10 @@ footer{background:#0a1422;color:rgba(244,242,236,.55);font-size:13px;padding:24p
 
   <h2>4. Service providers (recipients)</h2>
   <ul>
-    <li><b>GitHub Pages</b> (GitHub, Inc.) — website hosting; server logs may record IP addresses.</li>
-    <li><b>Google Fonts</b> (Google Ireland Ltd.) — font delivery.</li>
-    <li><b>cdnjs</b> (Cloudflare, Inc.) — delivery of the Leaflet map library.</li>
-    <li><b>OpenStreetMap</b> (OpenStreetMap Foundation) — map tiles.</li>
+    <li><b>GitHub Pages</b> (GitHub, Inc., USA) — website hosting, including the fonts and the map library used on the website; server logs may record IP addresses.</li>
+    <li><b>OpenStreetMap</b> (OpenStreetMap Foundation, United Kingdom) — map tiles loaded from the tile.openstreetmap.org servers, which receive your IP address and browser information.</li>
   </ul>
-  <p>Some of these providers may process data outside the European Economic Area. In such cases the safeguards provided by the GDPR apply, such as the EU–US Data Privacy Framework or the European Commission’s Standard Contractual Clauses.</p>
+  <p>These providers may process data outside the European Economic Area. Transfers to the USA (GitHub, Inc.) are covered by the EU–US Data Privacy Framework or the European Commission’s Standard Contractual Clauses. For the United Kingdom (OpenStreetMap Foundation), a European Commission adequacy decision applies. Map tiles may also be delivered through a network of cache servers located in other countries.</p>
 
   <h2>5. Cookies and local storage</h2>
   <p>The website does not use cookies. Only your chosen language (<code>arsenala5_lang</code>) is stored in your browser’s <i>localStorage</i>. This is not sent to us and does not identify you; you can clear it in your browser settings.</p>
@@ -139,13 +133,13 @@ footer{background:#0a1422;color:rgba(244,242,236,.55);font-size:13px;padding:24p
   <p class="upd">Действует с 24 сентября 2026 года</p>
 
   <h2>1. Оператор данных</h2>
-  <p>Оператором персональных данных является <b>ООО «Arsenāla 5»</b> (SIA; рег. № 40103674624; ул. Арсенала, 5, Рига, LV-1050, Латвия). Контактное лицо по вопросам конфиденциальности: Алексей Халавин, тел. <a href="tel:+37129205417">+371 29 205 417</a>.</p>
+  <p>Оператором персональных данных является <b>ООО «Arsenāla 5»</b> (SIA; рег. № 40103674624; ул. Арсенала, 5, Рига, LV-1050, Латвия). Контактное лицо по вопросам конфиденциальности: Алексей Халавин, тел. <a href="tel:+37129205417">+371 29 205 417</a>, <a href="mailto:info@arsenala5.lv">info@arsenala5.lv</a>.</p>
 
   <h2>2. Какие данные мы обрабатываем</h2>
   <p>Сайт носит информационный характер. На нём нет регистрации, форм заявок, аналитики или рекламных инструментов.</p>
   <ul>
     <li><b>Контактные данные.</b> Если вы связываетесь с нами по телефону или e-mail, мы обрабатываем предоставленную вами информацию (имя, фамилия, контакты, содержание сообщения), чтобы ответить на вопрос, предоставить информацию о проекте или организовать осмотр объекта.</li>
-    <li><b>Технические данные.</b> При открытии сайта ваш браузер автоматически передаёт IP-адрес и сведения о браузере поставщикам хостинга и доставки контента (см. пункт 4).</li>
+    <li><b>Технические данные.</b> При открытии сайта ваш браузер автоматически передаёт IP-адрес и сведения о браузере поставщику хостинга, а при загрузке карты — также поставщику изображений карты (см. пункт 4).</li>
   </ul>
 
   <h2>3. Цели и правовое основание</h2>
@@ -156,12 +150,10 @@ footer{background:#0a1422;color:rgba(244,242,236,.55);font-size:13px;padding:24p
 
   <h2>4. Поставщики услуг (получатели)</h2>
   <ul>
-    <li><b>GitHub Pages</b> (GitHub, Inc.) — хостинг сайта; в журналах сервера может фиксироваться IP-адрес.</li>
-    <li><b>Google Fonts</b> (Google Ireland Ltd.) — загрузка шрифтов.</li>
-    <li><b>cdnjs</b> (Cloudflare, Inc.) — загрузка картографической библиотеки Leaflet.</li>
-    <li><b>OpenStreetMap</b> (OpenStreetMap Foundation) — загрузка изображений карты.</li>
+    <li><b>GitHub Pages</b> (GitHub, Inc., США) — хостинг сайта, включая используемые на сайте шрифты и картографическую библиотеку; в журналах сервера может фиксироваться IP-адрес.</li>
+    <li><b>OpenStreetMap</b> (OpenStreetMap Foundation, Великобритания) — загрузка изображений карты (тайлов) с серверов tile.openstreetmap.org, которые получают ваш IP-адрес и сведения о браузере.</li>
   </ul>
-  <p>Некоторые из этих поставщиков могут обрабатывать данные за пределами Европейской экономической зоны. В таком случае применяются предусмотренные GDPR гарантии, например рамочное соглашение ЕС–США о конфиденциальности данных или стандартные договорные положения Европейской комиссии.</p>
+  <p>Эти поставщики могут обрабатывать данные за пределами Европейской экономической зоны. К передаче данных в США (GitHub, Inc.) применяется Рамочная программа ЕС–США о конфиденциальности данных (EU–US Data Privacy Framework) или стандартные договорные положения Европейской комиссии. В отношении Великобритании (OpenStreetMap Foundation) действует решение Европейской комиссии о достаточном уровне защиты данных. Изображения карты также могут доставляться через сеть кеширующих серверов, расположенных в других странах.</p>
 
   <h2>5. Cookie и локальное хранилище</h2>
   <p>Сайт не использует cookie. В локальном хранилище браузера (<i>localStorage</i>) сохраняется только выбранный вами язык (<code>arsenala5_lang</code>). Эти данные не передаются нам и не позволяют вас идентифицировать; их можно удалить в настройках браузера.</p>
