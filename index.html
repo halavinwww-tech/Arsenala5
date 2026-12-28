@@ -263,6 +263,8 @@ header .brand{display:none}
 .cta.ghost:hover{background:rgba(244,242,236,.1)}
 .hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:54px}
 @media(max-width:640px){.hero-facts{grid-template-columns:repeat(2,1fr)}.hero{padding-bottom:48px}}
+/* datorā hero teksts centrēts */
+@media(min-width:921px){.hero .wrap{display:flex;flex-direction:column;align-items:center;text-align:center}.hero-tag::after{content:"";width:36px;height:1px;background:currentColor;flex:none}.hero-addr{padding-left:0}.hero-cta{justify-content:center}.hero-facts{width:100%}}
 
 /* heritage */
 .split{display:grid;grid-template-columns:1.05fr 1fr;gap:72px;align-items:center}
