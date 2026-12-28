@@ -416,7 +416,7 @@ header .brand{display:none}
 footer{background:#0a1422;color:rgba(244,242,236,.5);font-size:13px;padding:26px 0}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .foot-links{display:flex;gap:22px;flex-wrap:wrap}
-footer .foot-legal{display:block;margin-top:14px;padding-top:14px;border-top:1px solid rgba(244,242,236,.08);font-size:12px;line-height:1.6;color:rgba(244,242,236,.38)}
+footer .foot-legal{display:block;margin-top:14px;padding-top:14px;border-top:1px solid rgba(244,242,236,.08);font-size:12px;line-height:1.6;color:rgba(244,242,236,.6)}
 
 /* lining numerals (font shorthand resets them) */
 .stat b,.kpi b,.hero-facts b,.lvl .ar,.house .idx,.hero h1,.strat .n,.c-meta b,.hero .sub,h2,h3{font-variant-numeric:lining-nums}
@@ -437,11 +437,14 @@ footer a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 .js .rv{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s ease}
 .js .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+.skip-link{position:absolute;left:-9999px;top:8px;z-index:10000;background:#fff;color:#000;padding:11px 16px;border-radius:6px;font-weight:600}.skip-link:focus{left:8px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:2px solid #b8954a!important;outline-offset:2px}
 </style>
 </head>
 <body>
 <script>document.documentElement.classList.add('js')</script>
 
+<a class="skip-link" href="#main" data-i18n="skip">Pāriet uz saturu</a>
 <header id="hdr">
   <div class="wrap nav">
     <a class="brand" href="#top">Trīs Maisi</a>
@@ -460,6 +463,7 @@ footer a{color:inherit;text-decoration:underline;text-underline-offset:3px}
   </div>
 </header>
 
+<main id="main" tabindex="-1">
 <section class="hero" id="top">
   <div class="hero-bg" role="img" aria-label="Arsenāla iela 5 fasāde"></div>
   <div class="wrap">
@@ -722,6 +726,8 @@ footer a{color:inherit;text-decoration:underline;text-underline-offset:3px}
   </div>
 </section>
 
+</main>
+
 <footer>
   <div class="wrap">
     <span data-i18n="ft.copy">© 2026 SIA „Arsenāla 5“ · Reģ. Nr. 40103674624 · Visas tiesības aizsargātas</span>
@@ -737,6 +743,7 @@ footer a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 const I18N={
 lv:{},
 en:{
+"skip":"Skip to content",
 "nav.heritage":"Heritage","nav.gallery":"Gallery","nav.concept":"Concept","nav.plans":"Plans","nav.finance":"Financials","nav.location":"Location","nav.contact":"Contact",
 "hero.tag":"Old Riga — UNESCO World Heritage","hero.addr":"Arsenāla iela 5, Riga, LV-1050, Latvia","hero.sub":"An 18th-century warehouse complex in the historic heart of Riga — ready to become a building of 27–32 apartments and commercial space.","hero.cta1":"Request information","hero.cta2":"Financials","hero.f1":"Net lettable area","hero.f2":"Apartments","hero.f3":"Gross development value","hero.f4":"IRR per year",
 "her.eyebrow":"Historic heritage","her.title":"Three warehouses. One building. Three centuries.","her.lead":"The building at Arsenāla iela 5 grew out of three warehouses — “Nastu nesējs” (Burden Carrier), “Trīs brāļi” (Three Brothers) and “Cukura vārītājs” (Sugar Boiler). Authentic 18th-century façades, load-bearing structures, beams, columns and historic goods hoists have survived.","her.b1":"Architectural monument of State importance","her.b2":"Historic Centre of Riga — urban monument","her.b3":"UNESCO World Heritage Site","her.b4":"Land plot and building","her.b4v":"Single title",
@@ -751,6 +758,7 @@ en:{
 "ct.eyebrow":"Contact","ct.title":"Discover the project in detail","ct.lead":"Request the full information memorandum, architectural documentation and financial model, or book a site visit.","ct.mail":"Send an e-mail","ct.person":"Contact person","ct.reg":"Reg. No.","ct.lead2":"Get in touch directly — we will prepare everything you need to make a decision.","ct.i1":"Full information memorandum","ct.i2":"Architectural documentation and floor plans","ct.i3":"Financial model and cost estimates","ct.i4":"On-site viewing","ct.lang":"We speak Latvian, English and Russian","ct.call":"Call","faq.eyebrow":"FAQ","faq.title":"The property in brief","faq.q1":"What is “Trīs Maisi” at Arsenāla iela 5?","faq.a1":"An 18th-century warehouse complex in Riga Old Town, historically formed from three warehouses — “Nastu nesējs” (Burden Carrier), “Trīs brāļi” (Three Brothers) and “Cukura vārītājs” (Sugar Boiler). The building is a State architectural monument No. 6578 within the UNESCO World Heritage Site “Historic Centre of Riga”.","faq.q2":"How large is the building and what is planned?","faq.a2":"Total net lettable area is ~1,850 m²: 1,390 m² residential (27–32 apartments on floors 2–4), 351 m² of ground-floor commercial space and 108 m² of basement technical/storage premises.","faq.q3":"What are the project’s financial metrics?","faq.a3":"The business plan assumes CAPEX of €5.05M, gross development value (GDV) of €8.32M, gross profit of ~€3.27M, ROI of 64.7% and IRR of 24.5% p.a. over a 24–30 month cycle. In the rental scenario NOI is ~€420,000 per year. Figures are indicative.","faq.q4":"Where exactly is the property?","faq.a4":"Arsenāla iela 5, Riga, LV-1050 — in Old Riga, a 2-minute walk from Riga Castle and Castle Square, next to the Art Museum “Riga Bourse” and the Daugava embankment.","faq.q5":"How can I get more information or arrange a viewing?","faq.a5":"Contact Aleksejs Halavins, tel. +371 29 205 417, “Arsenāla 5” Ltd (SIA).","ft.privacy":"Privacy policy","ft.copy":"© 2026 “Arsenāla 5” Ltd (SIA) · Reg. No. 40103674624 · All rights reserved","ft.top":"Back to top ↑","ft.legal":"All rights to the information on this page belong to “Arsenāla 5” Ltd (SIA). Republishing or any other use without the owner’s written consent is not permitted."
 },
 ru:{
+"skip":"Перейти к содержимому",
 "nav.heritage":"Наследие","nav.gallery":"Галерея","nav.concept":"Концепция","nav.plans":"Планировка","nav.finance":"Финансы","nav.location":"Расположение","nav.contact":"Контакты",
 "hero.tag":"Старая Рига — наследие ЮНЕСКО","hero.addr":"ул. Арсенала, 5, Рига, LV-1050, Латвия","hero.sub":"Складской комплекс XVIII века в историческом центре Риги — готов стать домом на 27–32 квартиры с коммерческими помещениями.","hero.cta1":"Запросить информацию","hero.cta2":"Финансовые показатели","hero.f1":"Полезная площадь","hero.f2":"Квартиры","hero.f3":"Выручка (GDV)","hero.f4":"IRR годовых",
 "her.eyebrow":"Историческое наследие","her.title":"Три склада. Один дом. Три столетия.","her.lead":"Здание на ул. Арсенала, 5 исторически сложилось из трёх складов — «Nastu nesējs» (Носильщик), «Trīs brāļi» (Три брата) и «Cukura vārītājs» (Сахаровар). Сохранились аутентичные фасады XVIII века, несущие конструкции, балки, колонны и исторические грузовые подъёмники.","her.b1":"Памятник архитектуры государственного значения","her.b2":"Исторический центр Риги — памятник градостроительства","her.b3":"Объект всемирного наследия ЮНЕСКО","her.b4":"Земельный участок и здание","her.b4v":"Единая собственность",
