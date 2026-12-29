@@ -331,7 +331,8 @@ header .brand{display:none}
 .tabs button:hover{border-color:var(--brick);color:var(--brick-ink)}
 .tabs button.on{background:var(--ink);border-color:var(--ink);color:var(--cream)}
 .plan-box{background:#fff;padding:28px;display:grid;grid-template-columns:1fr 300px;gap:34px;align-items:start}
-.plan-box img{width:100%;cursor:zoom-in}
+.plan-open{display:block;width:100%;background:none;border:0;padding:0;cursor:zoom-in}
+.plan-box img{display:block;width:100%}
 .plan-side h3{font-size:30px}
 .plan-side p{font-size:14.5px;color:var(--ink-2);margin-bottom:18px}
 .rooms{width:100%;border-collapse:collapse;font-size:13.5px}
@@ -623,7 +624,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
       <button data-plan="section" data-i18n="pl.t4">Griezums</button>
     </div>
     <div class="plan-box">
-      <img id="planImg" src="/assets/plan-ground.jpg" alt="">
+      <button type="button" class="plan-open" id="planBtn"><img id="planImg" src="/assets/plan-ground.jpg" alt=""></button>
       <div class="plan-side">
         <h3 id="planTitle"></h3>
         <p id="planText"></p>
@@ -828,7 +829,7 @@ setLang(document.documentElement.lang||'lv');
 
 // lightbox
 const openLb=im=>{const i=$('#lb img');i.src=im.src;i.alt=im.alt;$('#lb').setAttribute('aria-label',im.alt);$('#lb').showModal()};
-$('#planImg').onclick=()=>openLb($('#planImg'));
+$('#planBtn').onclick=()=>openLb($('#planImg'));
 $('#lb').onclick=()=>$('#lb').close(); // Escape closes it natively, focus returns to the opener
 $$('.g-grid figure').forEach((f,i)=>{
   const b=document.createElement('button');b.type='button';b.className='g-open';
